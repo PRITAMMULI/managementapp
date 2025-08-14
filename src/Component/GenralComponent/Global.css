@@ -1,0 +1,62 @@
+/* new_navbar CSS start */
+.new_navbar {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+  z-index: 90;
+}
+
+.navbar_logo {
+  height: 50px;
+  width: 150px;
+}
+
+.navbar_logo:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+  box-shadow: 2px 2px 2px 2px rgba(229, 209, 209, 0.226);
+}
+
+.new_navbar_items {
+  justify-content: end;
+  display: flex;
+  width: 80%;
+}
+
+.login_button {
+  margin-right: 50px;
+}
+
+/* new_navbar CSS end */
+
+/* Signup CSS Start */
+
+.signup-background {
+  background-color: #f1f1f1;
+  height: 100vh;
+  width: 100vw;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+#form {
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+.signupBtn {
+     width: 60%;
+    border-radius: 50px;
+    background-color: rgb(230, 28, 230);
+    color: #ffffff;
+}
+
+.signupBtn:hover {
+  background-color: rgb(230, 28, 230);
+  color: #ffffff;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+/* Signup CSS End */
